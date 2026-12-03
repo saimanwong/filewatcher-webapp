@@ -2,4 +2,4 @@ module github.com/saimanwong/filewatcher-webapp
 
 go 1.14
 
-require github.com/gorilla/websocket v1.4.2
+require github.com/gorilla/websocket v1.5.3
